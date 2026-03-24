@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="A星三维迷宫问题.vcxproj" Id="d8a7f4d9-f4b4-4c0d-87e7-3d80019fb07d" />
+</Solution>
